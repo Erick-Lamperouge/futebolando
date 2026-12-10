@@ -1,3 +1,5 @@
+> Registro histórico de 26/11/2026. A situação atual do lote e as pendências resolvidas estão em [REVIEW-2026-12-10.md](REVIEW-2026-12-10.md).
+
 # Primeira conferência editorial — regras, 26/11/2026
 Base cf82f0b486343c982d566ca81b7a6b081614caf9; quatro episódios e respectivas traduções conferidos contra as páginas de regras IFAB consultadas, seletor 2026/27 e alterações históricas 2025/26. Revisão assistida, não aprovação humana ou publicação. Mantidos IDs, slugs, referências, status draft, reviewedAt null, papéis das cinco camadas e mídia. Nenhuma nova fotografia ou estatística real.
 - offside-guide: critérios cumulativos, referência do penúltimo/dois últimos adversários, limite do braço e diferença entre desvio, jogo deliberado do adversário e defesa deliberada. Exceção histórica do instante de soltura em lançamento do goleiro confirmada. Fonte https://www.theifab.com/laws/latest/offside/ (11.1–11.4), https://www.theifab.com/law-changes/2025-26/ (11.2).

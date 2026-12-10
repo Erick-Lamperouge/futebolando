@@ -1,3 +1,5 @@
+> Registro histórico de 26/11/2026. A situação atual do lote e as pendências resolvidas estão em [REVIEW-2026-12-10.md](REVIEW-2026-12-10.md).
+
 # Segunda conferência editorial — clubes, competição, tática e estatística
 Data: 26/11/2026. Base editorial 2cc3e76ee3e6c5459ca48dfce71fd3435e2fbfea. Revisão assistida dos quatro artigos restantes em PT-BR e EN, mantendo status draft, reviewedAt null, IDs, URLs, seções e mídias. Não é revisão humana nem autorização de publicação.
 - Real Madrid: fonte oficial de 6/3/2026 confirma eleição da diretoria em 1902, cinco primeiras taças e sexta em 1966; fonte oficial de 20/5/2026 confirma vitória de 1998 sobre Juventus, 32 anos e Mijatovic; UEFA 30/5/2026 confirma 15 títulos, nove pós-1992 e três seguidos de 2016–18. Recorte explícito; diagrama de marcos não é lista completa.
